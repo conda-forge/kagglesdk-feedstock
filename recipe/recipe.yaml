@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.38"
+  version: "0.1.39"
 
 package:
   name: kagglesdk
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/k/kagglesdk/kagglesdk-${{ version }}.tar.gz
-  sha256: fe4033537e8546b7a3ff77da183c3410b189eb8793a7573c58780eb14f5fd5c5
+  sha256: 9cc0130ff7d0c69134924fd6a745292a53f2d4ce2cc3b419465fb752ebb39e22
 
 build:
   number: 0
